@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Hide Google Sidebar",
-  "description": "Hide the left sidebar on the Google homepage and reclaim its space.",
-  "version": "1.0.0",
+  "description": "Hide the left sidebar on the Google homepage and search pages.",
+  "version": "1.0.1",
   "icons": { "128": "icon.png" },
   "content_scripts": [
     {
@@ -11,18 +11,26 @@
         "https://www.google.com/?*",
         "https://www.google.com/webhp",
         "https://www.google.com/webhp?*",
+        "https://www.google.com/search",
+        "https://www.google.com/search?*",
         "https://google.com/",
         "https://google.com/?*",
         "https://google.com/webhp",
         "https://google.com/webhp?*",
+        "https://google.com/search",
+        "https://google.com/search?*",
         "https://www.google.ie/",
         "https://www.google.ie/?*",
         "https://www.google.ie/webhp",
         "https://www.google.ie/webhp?*",
+        "https://www.google.ie/search",
+        "https://www.google.ie/search?*",
         "https://google.ie/",
         "https://google.ie/?*",
         "https://google.ie/webhp",
-        "https://google.ie/webhp?*"
+        "https://google.ie/webhp?*",
+        "https://google.ie/search",
+        "https://google.ie/search?*"
       ],
       "css": ["sidebar.css"],
       "run_at": "document_start"
