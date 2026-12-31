@@ -1,0 +1,16 @@
+/* Google uses different rail containers across homepage rollouts. */
+.O1wTmf,
+.aim-lhs-panel-container,
+[data-lhsb],
+[data-xid="m3fCN"],
+[jsname="lz2xLb"] {
+  display: none !important;
+}
+
+/* Some layouts reserve a gutter on the page even when the rail is hidden. */
+body:has(.O1wTmf, .aim-lhs-panel-container, [data-lhsb]) .plsC5e,
+body > div:has(.aim-lhs-panel-container, [data-lhsb]),
+body#gsr.K9MSg:has(.O1wTmf, .aim-lhs-panel-container, [data-lhsb]) {
+  margin-inline-start: 0 !important;
+  padding-inline-start: 0 !important;
+}

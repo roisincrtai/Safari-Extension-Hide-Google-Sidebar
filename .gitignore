@@ -1,0 +1,5 @@
+.DS_Store
+/build/*
+!/build/release/
+/build/release/*
+!/build/release/Hide Google Sidebar.zip
