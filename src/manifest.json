@@ -2,8 +2,14 @@
   "manifest_version": 3,
   "name": "Hide Google Sidebar",
   "description": "Hide the left sidebar on the Google homepage and search pages.",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "icons": { "128": "icon.png" },
+  "permissions": ["storage"],
+  "action": {
+    "default_title": "Hide Google Sidebar",
+    "default_icon": "icon.png",
+    "default_popup": "popup.html"
+  },
   "content_scripts": [
     {
       "matches": [
@@ -33,6 +39,7 @@
         "https://google.ie/search?*"
       ],
       "css": ["sidebar.css"],
+      "js": ["sidebar.js"],
       "run_at": "document_start"
     }
   ]

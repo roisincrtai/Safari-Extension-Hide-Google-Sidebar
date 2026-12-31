@@ -1,16 +1,22 @@
+/* sidebar.js sets data-google-sidebar="show" on <html> when hiding is turned off. */
+
 /* Google uses different rail containers across homepage rollouts. */
-.O1wTmf,
-.aim-lhs-panel-container,
-[data-lhsb],
-[data-xid="m3fCN"],
-[jsname="lz2xLb"] {
+:root:not([data-google-sidebar="show"]) :is(
+  .O1wTmf,
+  .aim-lhs-panel-container,
+  [data-lhsb],
+  [data-xid="m3fCN"],
+  [jsname="lz2xLb"]
+) {
   display: none !important;
 }
 
 /* Some layouts reserve a gutter on the page even when the rail is hidden. */
-body:has(.O1wTmf, .aim-lhs-panel-container, [data-lhsb]) .plsC5e,
-body > div:has(.aim-lhs-panel-container, [data-lhsb]),
-body#gsr.K9MSg:has(.O1wTmf, .aim-lhs-panel-container, [data-lhsb]) {
+:root:not([data-google-sidebar="show"]) :is(
+  body:has(.O1wTmf, .aim-lhs-panel-container, [data-lhsb]) .plsC5e,
+  body > div:has(.aim-lhs-panel-container, [data-lhsb]),
+  body#gsr.K9MSg:has(.O1wTmf, .aim-lhs-panel-container, [data-lhsb])
+) {
   margin-inline-start: 0 !important;
   padding-inline-start: 0 !important;
 }
